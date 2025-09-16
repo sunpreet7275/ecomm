@@ -1,0 +1,23 @@
+<div class="cart-page">
+    <h2>Cart</h2>
+    <div *ngIf="items.length === 0">Your cart is empty</div>
+    <div class="line" *ngFor="let it of items">
+        <img [src]="it.product.image || 'assets/placeholder.png'" alt="" />
+        <div class="body">
+            <div class="title">{{ it.product.name }}</div>
+            <div class="price">₹{{ it.priceAtAdd }}</div>
+            <div class="qty">Qty: <input type="number" [value]="it.qty"
+                    (change)="changeQty(it.id, $any($event.target).value)" min="1" /></div>
+        </div>
+        <div class="actions"><button (click)="remove(it.id)">Remove</button></div>
+    </div>
+    <aside class="summary">
+        <div>Subtotal: ₹{{ subtotal }}</div>
+        <div>Discounts: -₹{{ promoDiscount }}</div>
+        <div>Delivery: ₹{{ deliveryCharge }}</div>
+        <hr />
+        <div class="total">Total: ₹{{ finalTotal }}</div>
+        <button routerLink="/checkout" [disabled]="items.length === 0">Proceed to
+            checkout</button>
+    </aside>
+</div>

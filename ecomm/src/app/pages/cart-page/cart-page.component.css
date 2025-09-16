@@ -1,0 +1,5 @@
+.cart-page { display:flex; gap:16px }
+.line { display:flex; gap:12px; padding:8px 0; align-items:center; border-bottom:1px solid #eee }
+.line img { width:80px; height:80px; object-fit:cover }
+.summary { margin-left:auto; width:260px; padding:12px; border:1px solid #eee;
+border-radius:6px }

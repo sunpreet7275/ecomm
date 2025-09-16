@@ -1,0 +1,5 @@
+.mini-cart { width: 320px; padding: 8px; }
+.mini-item { display:flex; gap:8px; align-items:center; padding:6px 0; }
+.mini-item img { width:48px; height:48px; object-fit:cover }
+.info { flex:1 }
+.remove { background:transparent; border:none; font-size:18px }

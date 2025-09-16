@@ -1,0 +1,42 @@
+{
+  "products": [
+    { "id": "p1", "name": "Blue Jacket", "image": "assets/placeholder.png", "price": 1999, "sku": "BJ-001", "stock": 10 },
+    { "id": "p2", "name": "Sneakers", "image": "assets/placeholder.png", "price": 2999, "sku": "SN-001", "stock": 5 },
+    { "id": "p3", "name": "Backpack", "image": "assets/placeholder.png", "price": 899, "sku": "BP-001", "stock": 8 },
+    { "id": "p4", "name": "Formal Shirt", "image": "assets/placeholder.png", "price": 1299, "sku": "FS-001", "stock": 15 },
+    { "id": "p5", "name": "Casual T-Shirt", "image": "assets/placeholder.png", "price": 699, "sku": "TS-001", "stock": 25 },
+    { "id": "p6", "name": "Jeans", "image": "assets/placeholder.png", "price": 1499, "sku": "JN-001", "stock": 12 },
+    { "id": "p7", "name": "Leather Belt", "image": "assets/placeholder.png", "price": 499, "sku": "LB-001", "stock": 30 },
+    { "id": "p8", "name": "Wrist Watch", "image": "assets/placeholder.png", "price": 3999, "sku": "WW-001", "stock": 7 },
+    { "id": "p9", "name": "Sunglasses", "image": "assets/placeholder.png", "price": 1199, "sku": "SG-001", "stock": 20 },
+    { "id": "p10", "name": "Sports Cap", "image": "assets/placeholder.png", "price": 399, "sku": "CP-001", "stock": 18 },
+    { "id": "p11", "name": "Running Shorts", "image": "assets/placeholder.png", "price": 799, "sku": "RS-001", "stock": 22 },
+    { "id": "p12", "name": "Track Jacket", "image": "assets/placeholder.png", "price": 1799, "sku": "TJ-001", "stock": 9 },
+    { "id": "p13", "name": "Hiking Boots", "image": "assets/placeholder.png", "price": 3499, "sku": "HB-001", "stock": 6 },
+    { "id": "p14", "name": "Travel Duffel Bag", "image": "assets/placeholder.png", "price": 2299, "sku": "TB-001", "stock": 11 },
+    { "id": "p15", "name": "Wireless Earbuds", "image": "assets/placeholder.png", "price": 2499, "sku": "WE-001", "stock": 14 }
+  ],
+  "cart": [
+    {
+      "id": 1,
+      "product": { "id": "p2", "name": "Sneakers", "price": 2999 },
+      "qty": 1,
+      "priceAtAdd": 2999,
+      "removed": false
+    },
+    {
+      "id": 2,
+      "product": { "id": "p5", "name": "Casual T-Shirt", "price": 699 },
+      "qty": 2,
+      "priceAtAdd": 699,
+      "removed": false
+    },
+    {
+      "id": 3,
+      "product": { "id": "p8", "name": "Wrist Watch", "price": 3999 },
+      "qty": 1,
+      "priceAtAdd": 3999,
+      "removed": false
+    }
+  ]
+}

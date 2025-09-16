@@ -1,0 +1,15 @@
+<div class="mini-cart">
+    <div *ngIf="items.length === 0">Cart is empty</div>
+    <div *ngFor="let it of items" class="mini-item">
+        <img [src]="it.product.image || 'assets/placeholder.png'" alt="" />
+        <div class="info">
+            <div class="name">{{ it.product.name }}</div>
+            <div class="meta">₹{{ it.priceAtAdd }} x <input type="number" [value]="it.qty"
+                    (change)="changeQty(it.id, $any($event.target).value)" min="1" /></div>
+        </div>
+        <button class="remove" (click)="remove(it.id)">×</button>
+    </div>
+    <div class="mini-footer">
+        <a routerLink="/cart">View cart</a>
+    </div>
+</div>
